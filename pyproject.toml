@@ -1,0 +1,9 @@
+[project]
+name = "ComfyUI_PromptTagsDB"
+description = "A powerful ComfyUI custom node package for managing Chinese prompt tag databases and tag selectors"
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI_PromptTagsDB"

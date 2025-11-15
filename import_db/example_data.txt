@@ -1,0 +1,59 @@
+# 一级分类: scene (场景)
+## 二级分类: indoor (室内)
+客厅: living_room
+卧室: bedroom
+厨房: kitchen
+浴室: bathroom
+
+## 二级分类: outdoor (户外)
+公园: park
+街道: street
+森林: forest
+海滩: beach
+
+## 二级分类: fantasy (奇幻)
+魔法城堡: magic_castle
+仙境: fairyland
+太空: space
+
+
+# 一级分类: character (角色)
+## 二级分类: gender (性别)
+男性: male
+女性: female
+中性: neutral
+
+## 二级分类: age (年龄)
+儿童: child
+青少年: teenager
+成年人: adult
+老年人: elderly
+
+## 二级分类: occupation (职业)
+教师: teacher
+医生: doctor
+工程师: engineer
+艺术家: artist
+
+
+# 一级分类: style (风格)
+## 二级分类: art_style (艺术风格)
+写实主义: realism
+印象派: impressionism
+抽象派: abstract
+赛博朋克: cyberpunk
+蒸汽朋克: steampunk
+
+## 二级分类: color_tone (色调)
+暖色调: warm_tone
+冷色调: cool_tone
+黑白: black_and_white
+高饱和度: high_saturation
+低饱和度: low_saturation
+
+## 二级分类: mood (氛围)
+欢快的: cheerful
+忧郁的: melancholy
+神秘的: mysterious
+恐怖的: horror
+浪漫的: romantic

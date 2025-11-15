@@ -1,0 +1,225 @@
+# 一级分类: basic_techniques（基本电影技巧）
+## 二级分类: mechanical_motion（机械运动）
+升降机拍摄: crane_shot  
+摇臂拍摄: boom_shot  
+移动摄影: dolly_shot  
+跟移: tracking_shot  
+斯坦尼康拍摄: steadicam_shot
+
+## 二级分类: camera_movement（摄影机运动基础）
+横摇: pan  
+俯仰: tilt  
+变焦点: focus_pull  
+变焦距: zoom  
+
+## 二级分类: transition（转场）
+切换: cut  
+叠化: dissolve  
+淡入: fade_in  
+淡出: fade_out  
+淡变为黑: fade_to_black  
+淡变为白: fade_to_white  
+划变: wipe  
+蒙太奇段落: montage_sequence
+页面翻转: page_turn  
+垂直百叶窗: vertical_blinds  
+变形转场: morph
+
+# 一级分类: composition（构图）
+## 二级分类: framing_and_shot_size（取景与景别）
+主镜头: master_shot  
+定场镜头: establishing_shot  
+全景: full_shot  
+中景: medium_shot  
+近景: close_up  
+大特写: extreme_close_up
+
+## 二级分类: camera_position（摄影机位置）
+低角度: low_angle  
+高角度: high_angle  
+极端低角度: extreme_low_angle  
+极端高角度: extreme_high_angle  
+鸟瞰视角: bird_eye_view
+
+## 二级分类: tilted_and_stylized_angles（倾斜与风格化角度）
+荷兰式倾斜: dutch_tilt  
+倾斜角度: canted_angle
+
+## 二级分类: staging（舞台调度）
+舞台调度: staging  
+纵深舞台调度: deep_staging  
+平面舞台调度: planar_staging
+
+## 二级分类: visual_guidance（视觉引导）
+视线引导: lead_the_eye
+
+## 二级分类: group_composition（群体构图）
+三人构图: triangle_group  
+四人构图: quadrilateral_group
+
+## 二级分类: internal_framing（画框内构图）
+内部画框: internal_frame
+
+# 一级分类: crane_techniques（升降技巧）
+## 二级分类: basic_crane_motions（基础升降运动）
+升降机上升、移开: crane_up_move_away  
+升降机下降、移近: crane_down_move_toward  
+升降机上升: crane_up  
+升降机下降: crane_down
+
+## 二级分类: expressive_crane_motions（表现性升降）
+搜索式升降: searching_crane  
+上升: rise_up  
+下降: fall_down  
+升降机前移升高: crane_forward_and_up  
+升降机上升跟进: crane_up_follow  
+升降机上升的情感表达: crane_up_expression  
+升降机上升、俯视: crane_up_look_down  
+升降机下降、仰视: crane_down_look_up
+
+# 一级分类: movement_techniques（运动技巧）
+## 二级分类: dolly_variants（推轨变体）
+跟拍: dolly_in  
+发现: discovery  
+后拉撤回: dolly_pull_back  
+后拉揭示: dolly_pull_reveal  
+扩展: open_up  
+精简: close_out  
+紧缩: draw_in  
+引出: draw_out  
+环绕: spin_around  
+飞越: fly_over  
+纵深移动: dolly_in_depth  
+移动上摇: dolly_up  
+移动俯摇: dolly_down  
+环绕观看: spin_look  
+穿越固体: through_solid  
+眩晕: vertigo  
+延伸移动: extend_dolly  
+收缩移动: contract_dolly  
+倒退移动: reverse_dolly  
+长镜头: long_take  
+延时揭示: delayed_revelation
+
+# 一级分类: perspective_techniques（视点技巧）
+## 二级分类: subjective_viewpoints（主观视点）
+（主观）视点: pov  
+带物（主观）视点: inventory_pov  
+物体（主观）视点: pov_object  
+抛射物（主观）视点: pov_projectile  
+随动: subjective_attachment
+
+## 二级分类: gaze_and_avoidance（凝视与回避）
+旁视: tension_away  
+背对摄影机: look_away_back  
+直视摄影机: direct_look
+
+## 二级分类: breaking_reality（打破现实）
+打破第四面墙: break_fourth_wall
+
+## 二级分类: voyeurism_and_observation（窥视与观察）
+窥视视点: voyeur  
+暗中偷窥: dark_voyeur
+
+## 二级分类: framing_filters（框限与滤镜）
+遮罩: mask  
+镶边: vignette
+
+## 二级分类: screen_filtering（画面筛滤）
+筛滤: screen_filter
+
+## 二级分类: reflection_and_refraction（映象与折射）
+映象: reflection  
+插件视点: portal_pov  
+影子: shadow  
+剪影: silhouette
+
+# 一级分类: camera_techniques（摄影机技巧）
+## 二级分类: rapid_motion（快速运动）
+快速摇摄: whip_pan  
+快速切换: whip_cut  
+快速变焦推摄: quick_zoom_in
+
+## 二级分类: focus_and_exposure（焦点与曝光）
+扫视: search_up  
+焦点前移: back_to_front_focus  
+散焦、昏厥: defocus_faint  
+调焦转场: focus_transition  
+曝光渐过: overexposure_gradual  
+曝光渐欠: underexposure_gradual
+
+## 二级分类: rotation_and_inversion（旋转与倒置）
+天花板旋转: ceiling_spin  
+颠倒拍摄: flip_over  
+摇晃的角度: shaky_angle  
+俯视旋转: top_down_spin
+
+# 一级分类: editing_techniques（剪辑技巧）
+## 二级分类: cut_types（剪接类型）
+跳切: jump_cut  
+匹配剪接: match_cut  
+对立剪接: impact_cut  
+对立运动: impact_move  
+主题剪接: thematic_cut  
+主题运动: thematic_move  
+潜意识剪接: subconscious_cut  
+交叉剪接: cross_cut  
+场景切换/特写变换: cutaway  
+定格: freeze_frame  
+视点剪接: look_at_cut  
+多重抓取: multiple_take  
+跳切式变焦推: cut_zoom_in  
+跳切式变焦拉: cut_zoom_out  
+跳切段落: jump_cut_sequence
+
+## 二级分类: composite_and_overlay（合成与叠加）
+分割画面: split_screen  
+附加画面: sub_clip  
+叠印: superimpose  
+填充、揭示画面: fill_reveal_frame  
+过人、揭示画面: walk_reveal_frame  
+拼贴: collage  
+相机快照: camera_snapshot  
+由照片到场景: photo_to_scene  
+瞬白: flash_white  
+闪切: flash_cut  
+闪跳切: flash_jump_cut
+
+# 一级分类: miscellaneous_techniques（其他技巧）
+## 二级分类: reality_manipulation（现实操控）
+电影中的现实: cinematic_reality
+
+## 二级分类: time_and_motion_effects（时间与动态效果）
+慢动作: slow_motion  
+快动作: fast_motion  
+动作混合: motion_mixer
+
+## 二级分类: imagistic_and_symbolic（意象与象征）
+影像的匹配: image_match  
+影像的不协调: image_mismatch  
+影像符号: icon
+
+## 二级分类: particles_and_crowds（粒子与群像）
+粒子: particles  
+角色群: crowd_group
+
+## 二级分类: optical_and_lens_effects（光学与镜头效果）
+焦点的分裂: split_field_diopter  
+照明: lighting_design  
+色彩: color_design  
+色度抠像: chroma_key  
+色彩渗透: color_seep  
+穿越眼睛的旅行: eye_travel  
+背景放映: rear_projection  
+“星球”的变焦: global_zoom  
+时间片段: time_slice  
+频闪: strobe  
+主色调滤光镜: tone_filter  
+负像: negative_image  
+意象: imagery  
+运动引起的活力: kinetic_energy  
+镜头: lens_choice
+
+## 二级分类: media_and_format（媒介与格式）
+混合媒体: mixed_media  
+混用胶片: mixed_film_stock
