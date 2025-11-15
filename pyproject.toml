@@ -6,4 +6,4 @@ license = { text = "MIT" }
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/YOUR_USERNAME/ComfyUI_PromptTagsDB"
+Repository = "https://github.com/Juejz/ComfyUI_PromptTagsDB"
